@@ -122,6 +122,23 @@
       font-size: .82rem;
     }
     footer a { color: inherit; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    .footer-nav {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 4px 19px;
+      width: 100%;
+      margin: 0 0 8px;
+    }
+    .footer-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      text-decoration: none;
+      color: var(--ivory);
+    }
+    .footer-nav a:hover { color: var(--orange); text-decoration: underline; }
     @media (max-width: 650px) {
       body {
         background-image:
@@ -150,6 +167,15 @@
       </nav>
     </section>
   </main>
-  <footer><a href="mailto:contact@thebitcoinalmanac.com">contact@thebitcoinalmanac.com</a></footer>
+  <footer>
+    <nav class="footer-nav" aria-label="Project information">
+      <a href="JOURNAL.html">Journal</a>
+      <a href="EDITORIAL-STANDARDS.html">Editorial Standards</a>
+      <a href="LEGAL.html">Legal</a>
+      <a href="PRIVACY.html">Privacy</a>
+      <a href="DISCLAIMER.html">Disclaimer</a>
+    </nav>
+    <a href="mailto:contact@thebitcoinalmanac.com">contact@thebitcoinalmanac.com</a>
+  </footer>
 </body>
 </html>
