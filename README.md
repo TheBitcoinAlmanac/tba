@@ -28,6 +28,20 @@ This repository serves as the public home of The Bitcoin Almanac website, its su
 
 It does not represent the complete archive of the project's research or unpublished work.
 
+## Public documentation
+
+| Document | Purpose |
+| --- | --- |
+| [Public Journal](JOURNAL.md) | Founding story and public milestones |
+| [Changelog](CHANGELOG.md) | Record of website and repository changes |
+| [Editorial and Research Standards](EDITORIAL-STANDARDS.md) | Evidence, methodology, verification, and corrections |
+| [Legal and Rights Notice](LEGAL.md) | Licensing, identity, attribution, and rights inquiries |
+| [Privacy Notice](PRIVACY.md) | Current website privacy practices |
+| [Educational and Informational Disclaimer](DISCLAIMER.md) | Historical and educational information boundaries |
+| [Contributions and Corrections](CONTRIBUTING.md) | Feedback and responsible contributions |
+| [Security Reporting](SECURITY.md) | Private security reporting and disclosure |
+| [MIT License](LICENSE) | Existing software license |
+
 ## Independence and licensing
 
 The Bitcoin Almanac is an independent initiative and does not represent Bitcoin Core, the Bitcoin network, or any official governing body of Bitcoin. References to other organizations, projects, and services do not imply endorsement.
