@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080F24">
+  <meta name="description" content="The Bitcoin Almanac — Every Month Has a Story. Every Date Has a History.">
+  <meta property="og:title" content="The Bitcoin Almanac">
+  <meta property="og:description" content="Every Month Has a Story. Every Date Has a History.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thebitcoinalmanac.com/">
+  <link rel="canonical" href="https://thebitcoinalmanac.com/">
+  <title>The Bitcoin Almanac</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --orange: #F7931A;
+      --midnight: #080F24;
+      --ivory: #F8EEDC;
+      --muted: #B8C2D6;
+      --line: rgba(247,147,26,.26);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { min-width: 280px; background: var(--midnight); }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      border-top: 4px solid var(--orange);
+      background-color: var(--midnight);
+      background-image:
+        linear-gradient(180deg, rgba(5,10,23,.10), rgba(5,10,23,.07) 55%, rgba(5,10,23,.82) 100%),
+        radial-gradient(ellipse at center, rgba(5,10,23,.48) 0%, rgba(5,10,23,.16) 48%, transparent 76%),
+        url("assets/tba-hero.png");
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      color: var(--ivory);
+      font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      flex: 1;
+      width: min(100%, 1100px);
+      margin: auto;
+      padding: clamp(38px, 7vh, 90px) 24px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+    }
+    .hero { width: 100%; }
+    .emblem {
+      display: block;
+      width: clamp(160px, 26vw, 250px);
+      aspect-ratio: 1;
+      height: auto;
+      object-fit: contain;
+      border-radius: 50%;
+      margin: 0 auto 22px;
+      box-shadow: 0 16px 68px #0006, 0 0 45px #f7931a12;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 500;
+      font-size: clamp(2.45rem, 5.25vw, 4.75rem);
+      line-height: 1.07;
+      letter-spacing: -.045em;
+      color: var(--orange);
+      text-shadow: 0 3px 20px rgba(0,0,0,.85);
+      margin: 0 auto;
+      text-wrap: balance;
+    }
+    .rule {
+      width: 90px;
+      height: 1px;
+      margin: 28px auto 24px;
+      background: var(--orange);
+      border: 0;
+    }
+    .tagline {
+      font: 400 clamp(1.12rem, 2.5vw, 1.55rem)/1.55 Georgia, "Times New Roman", serif;
+      color: var(--ivory);
+      text-shadow: 0 2px 12px rgba(0,0,0,.95);
+      margin: 0;
+      text-wrap: balance;
+    }
+    .tagline span { display: block; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 32px 0 0;
+    }
+    .button {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 49px;
+      padding: 11px 23px;
+      border-radius: 5px;
+      border: 1px solid var(--orange);
+      color: var(--orange);
+      font-weight: 650;
+      font-size: .93rem;
+      text-decoration: none;
+      transition: background .15s, color .15s;
+    }
+    .button.primary { background: var(--orange); color: #080F24; }
+    .button.primary:hover { background: #ffae4d; }
+    .button.secondary { background: rgba(8,15,36,.78); }
+    .button.secondary:hover { background: #202338; }
+    a:focus-visible { outline: 2px solid var(--ivory); outline-offset: 5px; }
+    footer {
+      width: min(1100px, calc(100% - 48px));
+      margin: 0 auto;
+      border-top: 1px solid var(--line);
+      padding: 20px 0 26px;
+      text-align: center;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+    footer a { color: inherit; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    @media (max-width: 650px) {
+      body {
+        background-image:
+          linear-gradient(180deg, rgba(5,10,23,.32), rgba(5,10,23,.30) 55%, rgba(5,10,23,.87) 100%),
+          url("assets/tba-hero.png");
+      }
+    }
+    @media (max-width: 450px) {
+      nav { flex-direction: column; width: min(100%, 280px); margin-inline: auto; }
+      h1 { max-width: 390px; }
+      .rule { margin-block: 22px; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="brand">
+      <img class="emblem" src="assets/tba-emblem.png" width="1254" height="1254" alt="Golden Bitcoin symbol above an open book">
+      <h1 id="brand">The Bitcoin Almanac</h1>
+      <hr class="rule">
+      <p class="tagline"><span>Every Month Has a Story.</span><span>Every Date Has a History.</span></p>
+      <nav aria-label="Connect with The Bitcoin Almanac">
+        <a class="button primary" href="https://github.com/TheBitcoinAlmanac/tba">Follow on GitHub</a>
+        <a class="button secondary" href="mailto:contact@thebitcoinalmanac.com">Contact Us</a>
+      </nav>
+    </section>
+  </main>
+  <footer><a href="mailto:contact@thebitcoinalmanac.com">contact@thebitcoinalmanac.com</a></footer>
+</body>
+</html>
