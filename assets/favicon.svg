@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">The Bitcoin Almanac</title>
+  <circle cx="64" cy="64" r="61" fill="#080F24"/>
+  <circle cx="64" cy="64" r="56" fill="none" stroke="#F7931A" stroke-width="5"/>
+  <g transform="translate(11 1) scale(.78)" fill="#F7931A">
+    <path fill-rule="evenodd" d="M43 29h11V19h7v10h6V19h7v10c13 1 21 8 21 19 0 8-4 14-11 17 9 3 13 10 13 18 0 12-9 20-23 21v9h-7v-9h-6v9h-7v-9H43V94h10V39H43Zm24 11v19h7c7 0 11-4 11-10s-4-9-11-9Zm0 30v23h8c8 0 12-4 12-12 0-7-5-11-12-11Z" transform="translate(4 -1) scale(.91 .84)"/>
+  </g>
+  <path d="M23 75c14 0 29 6 40 16v15c-11-8-26-13-44-13Z" fill="#F8EEDC"/>
+  <path d="M105 75c-14 0-29 6-40 16v15c11-8 26-13 44-13Z" fill="#F8EEDC"/>
+  <path d="M17 92c20 0 35 5 47 15 12-10 27-15 47-15l2 5c-21 0-36 5-49 16-13-11-28-16-49-16Z" fill="#F7931A"/>
+  <path d="M64 91v16" stroke="#080F24" stroke-width="2" stroke-linecap="round"/>
+</svg>
