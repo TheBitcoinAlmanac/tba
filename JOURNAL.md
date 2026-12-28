@@ -14,9 +14,9 @@ Today, that purpose acquired a name, a home, and a visual identity.
 
 The official domain, [thebitcoinalmanac.com](https://thebitcoinalmanac.com/), was established, along with a dedicated contact address and a public GitHub repository. A secure website was launched as the project's first public presence.
 
-The emblem brings together the Bitcoin symbol and an open book, representing the intersection of Bitcoin and knowledge. Bitcoin Orange and Midnight Blue became the foundational colors. The website's historical artwork places the origins of Bitcoin, cryptography, computing, digital scarcity, mining, and the global network within a single visual narrative.
+The emblem brings together the Bitcoin symbol and an open book, representing the intersection of Bitcoin and knowledge. Bitcoin Orange and Midnight Blue became the foundational colors. The website's AI-assisted historical illustration places the origins of Bitcoin, cryptography, computing, digital scarcity, mining, and the global network within a single visual narrative.
 
-The project's founding principles, legal and rights notice, privacy notice, educational disclaimer, editorial standards, and contribution and security policies were also established. These foundations are intended to guide the work as the project develops.
+The project's founding principles, [legal and rights notice](LEGAL.md), [privacy notice](PRIVACY.md), [educational disclaimer](DISCLAIMER.md), [editorial standards](EDITORIAL-STANDARDS.md), and [contribution](https://github.com/TheBitcoinAlmanac/tba/blob/main/CONTRIBUTING.md) and [security](https://github.com/TheBitcoinAlmanac/tba/blob/main/SECURITY.md) policies were also established. These foundations are intended to guide the work as the project develops.
 
 The journey ahead will be guided by historical accuracy, independent editorial judgment, and an appreciation for the significance of the record we seek to preserve. Our public progress will be documented here as meaningful milestones are reached.
 

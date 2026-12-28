@@ -20,11 +20,11 @@ This record documents significant public-facing changes to The Bitcoin Almanac. 
 
 ### Public documentation
 
-- Established the project introduction and principles in [README.md](README.md).
+- Established the project introduction and principles in [README.md](https://github.com/TheBitcoinAlmanac/tba/blob/main/README.md).
 - Established the [Legal and Rights Notice](LEGAL.md).
 - Established the [Privacy Notice](PRIVACY.md) and [Educational and Informational Disclaimer](DISCLAIMER.md).
 - Established the [Editorial and Research Standards](EDITORIAL-STANDARDS.md).
-- Established the [Contribution and Correction Policy](CONTRIBUTING.md) and [Security Reporting Policy](SECURITY.md).
+- Established the [Contribution and Correction Policy](https://github.com/TheBitcoinAlmanac/tba/blob/main/CONTRIBUTING.md) and [Security Reporting Policy](https://github.com/TheBitcoinAlmanac/tba/blob/main/SECURITY.md).
 
 The original MIT license was retained during the foundational setup.
 
@@ -38,5 +38,14 @@ The original MIT license was retained during the foundational setup.
 - Preserved the original MIT license text in the historical license archive without withdrawing prior valid permissions.
 - Aligned the legal notice, repository introduction, and contribution guidance with the policy.
 - Clarified that the public repository contains intentionally published materials and is not the complete working archive.
+
+### Website refinement
+
+- Added a concise homepage purpose statement while preserving the format-neutral brand identity.
+- Introduced a shared branded layout for public documents with consistent navigation and typography.
+- Optimized the hero and emblem for web delivery using WebP, reducing their combined image payload by approximately 93%; retained the original PNG assets.
+- Refined the mobile hero presentation and increased footer text size and navigation touch targets.
+- Added a dedicated branded social sharing image and Open Graph and social preview metadata.
+- Added a branded not-found page, identified the hero artwork as an illustration, and improved public-document navigation links.
 
 Official website: [thebitcoinalmanac.com](https://thebitcoinalmanac.com/).
