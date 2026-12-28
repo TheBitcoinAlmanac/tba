@@ -1,21 +1,48 @@
-MIT License
+THE BITCOIN ALMANAC — RIGHTS AND LICENSING POLICY
+TBA-RLP v1.0
+Adopted upon publication of this policy in the public repository.
 
-Copyright (c) 2026 The Bitcoin Almanac
+1. Scope and publication
+The Bitcoin Almanac is an independent historical, educational and publishing
+initiative. This public repository contains materials intentionally made
+available to the public. It is not the project's complete working archive.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. Prospective rights
+For newly released project-authored materials, and newly authored portions of
+subsequent revisions, rights are reserved to the extent held and legally
+protectable, unless a specific notice or applicable license grants permission.
+This policy does not grant a general open-source license. Separate terms may
+apply to software, publications, illustrations, and other materials.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+3. Public access and sharing
+Reading the public website, sharing ordinary links to it (including standard
+link previews), and discussing or referring to its subject matter are welcome.
+Access, viewing and forking of the public repository remain subject to
+GitHub's Terms of Service. Uses permitted by applicable law or by other
+applicable licenses remain permitted.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+4. Reuse and identity
+Where permission is legally required for reproduction, distribution,
+adaptation or commercial use of protected material, obtain permission from
+the relevant rights holder unless an applicable license already grants it.
+Do not use the project identity in a manner that falsely implies affiliation,
+endorsement or origin.
+
+5. Prior licenses and third-party rights
+This policy is prospective. It does not revoke or narrow permissions validly
+granted before its adoption, including applicable MIT permissions. The
+original MIT text is preserved at licenses/MIT-2026-12-27.txt. Where a prior
+license or applicable third-party license grants rights, its terms continue to
+govern that material. This policy does not determine which previously
+published files were covered by the original license.
+
+6. Limits of claims
+No exclusive rights are claimed in Bitcoin itself, facts, ideas, public-domain
+material, or third-party work. Claims concerning AI-assisted work are limited
+to rights actually held and legally protectable human authorship. No federal
+trademark registration is asserted.
+
+7. Inquiries
+contact@thebitcoinalmanac.com
+https://thebitcoinalmanac.com/
+See LEGAL.md for additional information.
