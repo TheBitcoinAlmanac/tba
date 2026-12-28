@@ -2,25 +2,25 @@
 
 The Bitcoin Almanac
 
-**Initial notice — December 27, 2026**
+**Initial notice and licensing policy clarification — December 27, 2026**
 
 ## 1. Identity and independence
 
 The Bitcoin Almanac is an independent project. The project name, emblem, visual identity, and related materials identify this initiative. References to Bitcoin, third-party names, organizations, and products identify their respective subjects; they do not imply affiliation, sponsorship, or endorsement. No claim of federal trademark registration is made here.
 
-## 2. Existing open-source license
+## 2. Rights and licensing policy
 
-The root [LICENSE](LICENSE) contains the MIT license originally published with this repository. Rights validly granted under that license remain subject to its terms. Public visibility does not itself create an unrestricted reuse license, although repository access and forking are subject to GitHub’s Terms of Service.
+The repository's [Rights and Licensing Policy (TBA-RLP v1.0)](https://github.com/TheBitcoinAlmanac/tba/blob/main/LICENSE) establishes a prospective rights framework. Newly released project-authored materials and newly authored portions of later revisions are reserved to the extent held and legally protectable unless an applicable license or specific notice grants permission.
 
-## 3. Future content and separate rights notices
+The original MIT license is preserved in the [historical license archive](https://github.com/TheBitcoinAlmanac/tba/blob/main/licenses/MIT-2026-12-27.txt). This policy does not revoke or narrow valid permissions previously granted under that license and does not determine which previously released files it covered. Existing third-party terms continue to apply.
 
-For future releases, The Bitcoin Almanac intends to distinguish software made available under an open-source license from editorial, visual, publication, and other materials issued under separate rights or licensing notices. Where a particular release is separately licensed, consult that release's notice and any applicable upstream license.
+## 3. Publication and reuse
 
-For newly issued materials expressly identified as reserved, rights are reserved to the extent held and legally protectable, except for applicable license permissions and uses permitted by law.
+Public availability is intentional. The project's public repository is not its complete working archive. Only material suitable for public disclosure, copying and forking under applicable terms should be published here. Access and forking of the public repository remain subject to [GitHub's Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
 
-No notice in this document is intended to retroactively revoke permissions already granted, restrict rights afforded by law, or assert exclusive rights in facts, ideas, terminology, public-domain material, or third-party work. This document does not resolve the scope of past grants for particular files.
+Reading, ordinary link sharing (including standard previews), discussion, attribution and uses permitted by law or applicable licenses are welcome. For other reproduction, adaptation, distribution or commercial use of protected material, obtain permission where legally required. Use of the project identity must not falsely imply affiliation, endorsement or origin.
 
-Use of the project's name or emblem must not falsely suggest affiliation or endorsement. If permission is required for a proposed use, please contact the project before proceeding.
+Separate notices may accompany specific software releases, editorial works, artwork and publications. Rights are reserved only to the extent actually held and legally protectable. No claim of exclusive ownership is made over historical facts, ideas, Bitcoin itself, public-domain material or third-party works.
 
 ## 4. Attribution and third-party material
 
