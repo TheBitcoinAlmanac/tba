@@ -52,7 +52,7 @@
       font: 500 clamp(1.24rem, 3.2vw, 1.85rem)/1.15 Georgia, "Times New Roman", serif;
     }
     .brand img { display: block; width: 60px; height: 60px; border-radius: 50%; flex: 0 0 60px; }
-    .home-link { font-size: .94rem; font-weight: 600; }
+    .home-link { font-size: .94rem; font-weight: 600; display: inline-flex; align-items: center; min-height: 44px; }
     main { flex: 1; width: min(100% - 40px, 860px); margin-inline: auto; padding: clamp(36px, 6vw, 76px) 0; }
     article { font-size: clamp(1rem, 1.4vw, 1.075rem); }
     article > :first-child { margin-top: 0; }
@@ -89,7 +89,7 @@
     }
     .site-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; margin: 0 0 10px; }
     .site-footer nav a {
-      display: inline-flex; min-height: 40px; align-items: center;
+      display: inline-flex; min-height: 44px; align-items: center;
       color: var(--ivory); text-decoration: none;
     }
     .site-footer nav a:hover { color: var(--orange); text-decoration: underline; }
@@ -99,7 +99,7 @@
       .site-header { padding-block: 17px; }
       .brand { gap: 10px; }
       .brand img { width: 48px; height: 48px; flex-basis: 48px; }
-      .home-link { min-height: 36px; display: inline-flex; align-items: center; }
+      .site-footer > a { display: inline-flex; align-items: center; min-height: 44px; }
       article table { font-size: .88em; }
     }
   </style>
