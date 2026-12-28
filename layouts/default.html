@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080F24">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <title>{% if page.title and page.title != site.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <style>
+    :root {
+      color-scheme: dark;
+      --midnight: #080F24;
+      --orange: #F7931A;
+      --ivory: #F8EEDC;
+      --muted: #B8C2D6;
+      --line: rgba(247,147,26,.3);
+      --panel: #101b32;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { background: var(--midnight); }
+    body {
+      margin: 0;
+      min-width: 280px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      border-top: 4px solid var(--orange);
+      background: radial-gradient(ellipse at 50% 0%, #152039, var(--midnight) 42rem);
+      color: var(--ivory);
+      font: 16px/1.75 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--orange); text-underline-offset: .2em; }
+    a:hover { color: #ffbd69; }
+    a:focus-visible { outline: 2px solid var(--ivory); outline-offset: 5px; }
+    .skip-link {
+      position: absolute; left: 12px; top: -100px; padding: 10px 16px;
+      background: var(--midnight); color: var(--ivory); z-index: 2;
+    }
+    .skip-link:focus { top: 12px; }
+    .shell { width: min(100% - 40px, 1040px); margin-inline: auto; }
+    .site-header {
+      display: flex; flex-wrap: wrap; justify-content: space-between;
+      align-items: center; gap: 14px 24px; padding-block: 23px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 14px; min-width: 0;
+      color: var(--orange); text-decoration: none;
+      font: 500 clamp(1.24rem, 3.2vw, 1.85rem)/1.15 Georgia, "Times New Roman", serif;
+    }
+    .brand img { display: block; width: 60px; height: 60px; border-radius: 50%; flex: 0 0 60px; }
+    .home-link { font-size: .94rem; font-weight: 600; }
+    main { flex: 1; width: min(100% - 40px, 860px); margin-inline: auto; padding: clamp(36px, 6vw, 76px) 0; }
+    article { font-size: clamp(1rem, 1.4vw, 1.075rem); }
+    article > :first-child { margin-top: 0; }
+    article h1, article h2, article h3, article h4 {
+      color: var(--orange); font-family: Georgia, "Times New Roman", serif; font-weight: 500;
+      line-height: 1.22; text-wrap: pretty; scroll-margin-top: 24px;
+    }
+    article h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 1.05em; padding-bottom: .45em; border-bottom: 1px solid var(--line); }
+    article h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 1.8em 0 .5em; }
+    article h3 { font-size: 1.35rem; margin: 1.5em 0 .45em; }
+    article h4 { font-size: 1.15rem; }
+    article p, article ul, article ol { margin: .85em 0; }
+    article ul, article ol { padding-left: 1.5em; }
+    article li + li { margin-top: .35em; }
+    article strong { color: var(--ivory); }
+    article blockquote {
+      margin: 1.5em 0; padding: .3em 1.2em; border-left: 3px solid var(--orange);
+      background: var(--panel); color: var(--muted);
+    }
+    article hr { border: 0; border-top: 1px solid var(--line); margin: 2.4em 0; }
+    article img { max-width: 100%; height: auto; }
+    article table {
+      display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse;
+      margin: 1.5em 0; font-size: .95em;
+    }
+    article th, article td { padding: .65em .9em; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    article th { background: var(--panel); color: var(--orange); }
+    article pre { overflow-x: auto; padding: 1em; border: 1px solid var(--line); background: var(--panel); border-radius: 4px; }
+    article code { background: var(--panel); border-radius: 3px; padding: .12em .3em; font-size: .9em; }
+    article pre code { padding: 0; background: none; }
+    .site-footer {
+      padding: 22px 0 28px; border-top: 1px solid var(--line);
+      text-align: center; font-size: .94rem; color: var(--muted);
+    }
+    .site-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; margin: 0 0 10px; }
+    .site-footer nav a {
+      display: inline-flex; min-height: 40px; align-items: center;
+      color: var(--ivory); text-decoration: none;
+    }
+    .site-footer nav a:hover { color: var(--orange); text-decoration: underline; }
+    .site-footer > a { color: var(--muted); }
+    @media (max-width: 520px) {
+      .shell, main { width: calc(100% - 32px); }
+      .site-header { padding-block: 17px; }
+      .brand { gap: 10px; }
+      .brand img { width: 48px; height: 48px; flex-basis: 48px; }
+      .home-link { min-height: 36px; display: inline-flex; align-items: center; }
+      article table { font-size: .88em; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header shell">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/tba-emblem.png' | relative_url }}" alt="" width="60" height="60">
+      <span>The Bitcoin Almanac</span>
+    </a>
+    <a class="home-link" href="{{ '/' | relative_url }}">← Back to home</a>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <article>
+      {{ content }}
+    </article>
+  </main>
+  <footer class="site-footer shell">
+    <nav aria-label="Project information">
+      <a href="{{ '/JOURNAL.html' | relative_url }}"{% if page.url == '/JOURNAL.html' %} aria-current="page"{% endif %}>Journal</a>
+      <a href="{{ '/EDITORIAL-STANDARDS.html' | relative_url }}"{% if page.url == '/EDITORIAL-STANDARDS.html' %} aria-current="page"{% endif %}>Editorial Standards</a>
+      <a href="{{ '/LEGAL.html' | relative_url }}"{% if page.url == '/LEGAL.html' %} aria-current="page"{% endif %}>Legal</a>
+      <a href="{{ '/PRIVACY.html' | relative_url }}"{% if page.url == '/PRIVACY.html' %} aria-current="page"{% endif %}>Privacy</a>
+      <a href="{{ '/DISCLAIMER.html' | relative_url }}"{% if page.url == '/DISCLAIMER.html' %} aria-current="page"{% endif %}>Disclaimer</a>
+    </nav>
+    <a href="mailto:contact@thebitcoinalmanac.com">contact@thebitcoinalmanac.com</a>
+  </footer>
+</body>
+</html>
