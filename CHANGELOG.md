@@ -26,10 +26,17 @@ This record documents significant public-facing changes to The Bitcoin Almanac. 
 - Established the [Editorial and Research Standards](EDITORIAL-STANDARDS.md).
 - Established the [Contribution and Correction Policy](CONTRIBUTING.md) and [Security Reporting Policy](SECURITY.md).
 
-The existing MIT license was preserved.
+The original MIT license was retained during the foundational setup.
 
 ### Public record
 
 - Initiated the [Public Journal](JOURNAL.md) and changelog to record significant public milestones.
+
+### Rights and licensing clarification
+
+- Established the prospective Rights and Licensing Policy (TBA-RLP v1.0) for newly released project-authored materials, subject to applicable licenses and legal protections.
+- Preserved the original MIT license text in the historical license archive without withdrawing prior valid permissions.
+- Aligned the legal notice, repository introduction, and contribution guidance with the policy.
+- Clarified that the public repository contains intentionally published materials and is not the complete working archive.
 
 Official website: [thebitcoinalmanac.com](https://thebitcoinalmanac.com/).
