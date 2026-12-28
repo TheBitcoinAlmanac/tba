@@ -18,7 +18,7 @@ For general website or documentation issues, the [GitHub issue tracker](https://
 
 Proposed improvements should identify the affected files, explain the purpose of the change, and provide a concise summary of any testing performed.
 
-Contributions must be material the contributor is authorized to share. Code intended for inclusion in an MIT-licensed file should be compatible with the applicable license. Separate arrangements may be needed for other material.
+Contributions must be material the contributor is authorized to share. Code intended for inclusion in material covered by an existing MIT grant should be compatible with its applicable license. For other contributions, the project may require separately agreed permissions before incorporation or release under the [Rights and Licensing Policy](LICENSE). Submission alone is not an agreement to transfer ownership.
 
 The project reviews contributions before acceptance and may decline or request revisions. Submission does not guarantee acceptance, publication, or compensation.
 
