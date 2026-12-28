@@ -26,7 +26,7 @@ Our purpose is to make the Bitcoin story accessible through thoughtful, historic
 
 This repository serves as the public home of The Bitcoin Almanac website, its supporting files, and its public development record.
 
-It does not represent the complete archive of the project's research or unpublished work.
+It does not represent the complete archive of the project's research or unpublished work. Only material suitable for public disclosure and forking under applicable terms is published here.
 
 ## Public documentation
 
@@ -40,13 +40,14 @@ It does not represent the complete archive of the project's research or unpublis
 | [Educational and Informational Disclaimer](DISCLAIMER.md) | Historical and educational information boundaries |
 | [Contributions and Corrections](CONTRIBUTING.md) | Feedback and responsible contributions |
 | [Security Reporting](SECURITY.md) | Private security reporting and disclosure |
-| [MIT License](LICENSE) | Existing software license |
+| [Rights and Licensing Policy](LICENSE) | Current prospective rights and permissions framework |
+| [Original MIT license](licenses/MIT-2026-12-27.txt) | Preserved historical license text |
 
 ## Independence and licensing
 
 The Bitcoin Almanac is an independent initiative and does not represent Bitcoin Core, the Bitcoin network, or any official governing body of Bitcoin. References to other organizations, projects, and services do not imply endorsement.
 
-The repository includes an existing [MIT license](LICENSE). Please consult the applicable license and third-party rights before reusing material.
+The [Rights and Licensing Policy (TBA-RLP v1.0)](LICENSE) governs prospective project-authored releases, subject to any specific applicable license. The [original MIT license](licenses/MIT-2026-12-27.txt) is retained for the historical record; permissions previously granted remain intact. Public access and forking remain subject to GitHub's terms. Consult the applicable notices and the [Legal and Rights Notice](LEGAL.md) before reusing protected material.
 
 ## Contact
 
