@@ -129,7 +129,7 @@
       padding: 20px 0 26px;
       text-align: center;
       color: var(--muted);
-      font-size: .82rem;
+      font-size: .9375rem;
     }
     footer a { color: inherit; text-underline-offset: 3px; overflow-wrap: anywhere; }
     .footer-nav {
@@ -137,29 +137,43 @@
       flex-direction: row;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 4px 19px;
+      gap: 4px 20px;
       width: 100%;
       margin: 0 0 8px;
     }
     .footer-nav a {
       display: inline-flex;
       align-items: center;
-      min-height: 28px;
+      min-height: 44px;
+      padding-inline: 4px;
       text-decoration: none;
       color: var(--ivory);
     }
     .footer-nav a:hover { color: var(--orange); text-decoration: underline; }
     @media (max-width: 650px) {
       body {
+        /* Preserve the complete artwork at phone widths instead of cropping its sides. */
         background-image:
-          linear-gradient(180deg, rgba(5,10,23,.32), rgba(5,10,23,.30) 55%, rgba(5,10,23,.87) 100%),
+          linear-gradient(180deg, rgba(8,15,36,.08) 0, rgba(8,15,36,.48) 32vw, #080F24 62vw),
           url("assets/tba-hero.webp");
+        background-position: top center;
+        background-size: 100% 100%, 100% auto;
       }
+      main { padding: clamp(26px, 7vw, 44px) 20px 32px; place-items: start center; }
+      .emblem { width: clamp(132px, 34vw, 210px); margin-bottom: 18px; }
+      h1 { font-size: clamp(2rem, 7.8vw, 3.2rem); }
+      .rule { margin-block: 20px; }
+      .tagline { font-size: clamp(1.12rem, 3.8vw, 1.35rem); }
+      .purpose { margin-top: 18px; font-size: 1rem; line-height: 1.6; }
+      .hero nav { margin-top: 24px; }
+      footer { width: calc(100% - 32px); padding: 16px 0 20px; }
+      .footer-nav { gap: 0 12px; }
+      footer > a { display: inline-flex; align-items: center; min-height: 44px; }
     }
     @media (max-width: 450px) {
-      nav { flex-direction: column; width: min(100%, 280px); margin-inline: auto; }
+      .hero nav { flex-direction: column; width: min(100%, 280px); margin-inline: auto; }
       h1 { max-width: 390px; }
-      .rule { margin-block: 22px; }
+      .footer-nav { width: 100%; flex-direction: row; }
     }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
